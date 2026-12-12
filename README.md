@@ -8,14 +8,14 @@ WGU Student Scheduler provides a structured way to manage an entire academic deg
 
 ## Features
 
-- **Term Management** — Create, update, and delete academic terms with start and end dates.
-- **Course Tracking** — Associate courses with terms, track status, and set start/end date alerts.
-- **Assessments** — Record objective and performance assessments with due dates and goal date reminders.
-- **Mentors** — Save mentor contact information (name, phone, email) per course with quick dial support.
-- **Notes** — Keep course-specific notes and share them via email.
-- **Notification Alerts** — Receive local notifications for course start/end dates and assessment goal dates.
-- **Tabbed Detail Views** — View course details across four tabs: Details, Assessments, Mentors, and Notes.
-- **Data Persistence** — All data is stored locally in a SQLite database using Room with foreign key cascade deletes.
+- **Term Management** - Create, update, and delete academic terms with start and end dates.
+- **Course Tracking** - Associate courses with terms, track status, and set start/end date alerts.
+- **Assessments** - Record objective and performance assessments with due dates and goal date reminders.
+- **Mentors** - Save mentor contact information (name, phone, email) per course with quick dial support.
+- **Notes** - Keep course-specific notes and share them via email.
+- **Notification Alerts** - Receive local notifications for course start/end dates and assessment goal dates.
+- **Tabbed Detail Views** - View course details across four tabs: Details, Assessments, Mentors, and Notes.
+- **Data Persistence** - All data is stored locally in a SQLite database using Room with foreign key cascade deletes.
 
 ## Tech Stack
 
@@ -47,11 +47,11 @@ app/src/main/java/com/example/trussell/wgustudentscheduler/
 
 ## Data Model
 
-- **Term** — Top-level container with a name, start date, and end date.
-- **Course** — Linked to a Term via foreign key. Tracks name, status, dates, and alert flags.
-- **Assessment** — Linked to a Course. Tracks name, type (objective/performance), due date, goal date, and alert settings.
-- **Mentor** — Linked to a Course. Stores name, phone number, and email address.
-- **Note** — Linked to a Course. Stores a title and text entry.
+- **Term** - Top-level container with a name, start date, and end date.
+- **Course** - Linked to a Term via foreign key. Tracks name, status, dates, and alert flags.
+- **Assessment** - Linked to a Course. Tracks name, type (objective/performance), due date, goal date, and alert settings.
+- **Mentor** - Linked to a Course. Stores name, phone number, and email address.
+- **Note** - Linked to a Course. Stores a title and text entry.
 
 ## Building
 
@@ -69,7 +69,7 @@ To install on a connected device or emulator:
 
 ## Permissions
 
-- `CALL_PHONE` — Allows dialing a mentor's phone number directly from the app.
+- `CALL_PHONE` - Allows dialing a mentor's phone number directly from the app.
 
 ## Dependencies
 
